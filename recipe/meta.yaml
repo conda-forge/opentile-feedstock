@@ -1,5 +1,5 @@
 {% set name = "opentile" %}
-{% set version = "0.26.0" %}
+{% set version = "0.28.0" %}
 {% set python_min = "3.12" %}
 
 package:
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/opentile-{{ version }}.tar.gz
-  sha256: 053b15ebd7eda440944300f23cba971a9c822b8f2b10346161421c6cc43788ba
+  sha256: f690fb6e6d77e8f0fb08ef1b16bb6a3bd8f3e77f0bf215ec6c42690e579ed8e1
 
 build:
   noarch: python
